@@ -67,7 +67,7 @@ Durante a execução dos testes foram encontrados alguns problemas no sistema, c
 • Funcionalidade de exclusão de cursos não funciona corretamente  
 
 Os detalhes dos bugs estão documentados na pasta:
-/bug
+/Bugs
 
 ***
 
